@@ -1,0 +1,1456 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quantum Apex India | Pioneer in AI, Chips & Marketing</title>
+    <meta name="description" content="Quantum Apex India leads the way in computing chips, AI performance, and digital marketing growth.">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <style>
+:root {
+    --bg-color: #0b0303;
+    --text-color: #f5e0e0;
+    --primary-color: #ff512f;
+    --secondary-color: #f09819;
+    --accent-blue: #ff7e5f;
+    --accent-purple: #ffb347;
+    --accent-cyan: #ff416c;
+    --glass-bg: rgba(41, 16, 16, 0.4);
+    --glass-border: rgba(255, 100, 100, 0.1);
+    
+    font-family: 'Inter', sans-serif;
+    color: var(--text-color);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body, html {
+    background-color: var(--bg-color);
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+    cursor: none; /* Custom cursor */
+}
+
+/* Custom Cursor */
+.cursor {
+    position: fixed;
+    width: 8px;
+    height: 8px;
+    background-color: var(--primary-color);
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: 9999;
+    transform: translate(-50%, -50%);
+    box-shadow: 0 0 10px var(--primary-color), 0 0 20px var(--primary-color);
+}
+.cursor-follower {
+    position: fixed;
+    width: 30px;
+    height: 30px;
+    border: 1px solid rgba(0, 210, 255, 0.5);
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: 9998;
+    transform: translate(-50%, -50%);
+    transition: transform 0.1s;
+}
+
+/* Particles Background */
+#particles-js {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+
+/* Navigation */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem 5%;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 100;
+    background: rgba(3, 4, 11, 0.8);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--glass-border);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 900;
+    letter-spacing: 2px;
+    color: #fff;
+    text-shadow: 0 0 10px rgba(255,100,100,0.3);
+}
+
+.logo svg {
+    width: 35px;
+    height: 35px;
+    filter: drop-shadow(0 0 5px var(--primary-color));
+}
+
+.logo span {
+    color: var(--primary-color);
+    text-shadow: 0 0 15px var(--primary-color);
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+.nav-links a {
+    color: #a0aabf;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #fff;
+    text-shadow: 0 0 8px #fff;
+}
+
+/* Hero Section */
+.hero {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+}
+
+.hero-content {
+    max-width: 800px;
+    padding: 2rem;
+    z-index: 10;
+}
+
+.glitch {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 5rem;
+    font-weight: 900;
+    position: relative;
+    color: #fff;
+    margin-bottom: 1rem;
+    text-shadow: 0 0 20px rgba(255, 81, 47, 0.6);
+}
+
+.glitch::before, .glitch::after {
+    content: attr(data-text);
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0.8;
+}
+
+.glitch::before {
+    left: 2px;
+    text-shadow: -2px 0 var(--accent-blue);
+    clip: rect(44px, 450px, 56px, 0);
+    animation: glitch-anim 5s infinite linear alternate-reverse;
+}
+
+.glitch::after {
+    left: -2px;
+    text-shadow: -2px 0 var(--accent-purple);
+    clip: rect(44px, 450px, 56px, 0);
+    animation: glitch-anim2 5s infinite linear alternate-reverse;
+}
+
+@keyframes glitch-anim {
+    0% { clip: rect(10px, 9999px, 86px, 0); }
+    20% { clip: rect(32px, 9999px, 12px, 0); }
+    40% { clip: rect(89px, 9999px, 52px, 0); }
+    60% { clip: rect(14px, 9999px, 45px, 0); }
+    80% { clip: rect(5px, 9999px, 20px, 0); }
+    100% { clip: rect(48px, 9999px, 98px, 0); }
+}
+
+@keyframes glitch-anim2 {
+    0% { clip: rect(85px, 9999px, 23px, 0); }
+    20% { clip: rect(10px, 9999px, 56px, 0); }
+    40% { clip: rect(40px, 9999px, 80px, 0); }
+    60% { clip: rect(20px, 9999px, 14px, 0); }
+    80% { clip: rect(50px, 9999px, 45px, 0); }
+    100% { clip: rect(20px, 9999px, 86px, 0); }
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    color: #a0aabf;
+    margin-bottom: 2.5rem;
+    letter-spacing: 1px;
+}
+
+.cta-button {
+    display: inline-block;
+    padding: 1rem 2.5rem;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #fff;
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+    border-radius: 30px;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 20px rgba(0, 210, 255, 0.4);
+    border: none;
+    z-index: 1;
+}
+
+.cta-button::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, var(--secondary-color), var(--primary-color));
+    z-index: -1;
+    transition: opacity 0.3s ease;
+    opacity: 0;
+}
+
+.cta-button:hover::before {
+    opacity: 1;
+}
+
+.cta-button:hover {
+    box-shadow: 0 0 30px rgba(0, 210, 255, 0.6);
+    transform: translateY(-3px);
+}
+
+.scroll-down {
+    position: absolute;
+    bottom: 40px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: #fff;
+    font-size: 2rem;
+    animation: bounce 2s infinite;
+    opacity: 0.5;
+}
+
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% { transform: translateY(0) translateX(-50%); }
+    40% { transform: translateY(-20px) translateX(-50%); }
+    60% { transform: translateY(-10px) translateX(-50%); }
+}
+
+/* Sections */
+.section {
+    padding: 100px 5%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.section-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+.section-content.reverse {
+    grid-template-columns: 1fr 1fr;
+    direction: ltr;
+}
+
+.right-align .section-content {
+    direction: rtl;
+}
+.right-align .text-content, .right-align .visual-content {
+    direction: ltr; /* keep inner text normal */
+}
+
+h2 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 2rem;
+    line-height: 1.2;
+}
+
+.highlight {
+    color: var(--accent-blue);
+    text-shadow: 0 0 15px var(--accent-blue);
+}
+.highlight.purple {
+    color: var(--accent-purple);
+    text-shadow: 0 0 15px var(--accent-purple);
+}
+.highlight.cyan {
+    color: var(--accent-cyan);
+    text-shadow: 0 0 15px var(--accent-cyan);
+}
+
+.text-content p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #b0bbd0;
+    margin-bottom: 2rem;
+}
+
+.feature-list {
+    list-style: none;
+}
+
+.feature-list li {
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.glow-icon {
+    font-size: 1.5rem;
+}
+
+.glow-icon.blue { color: var(--accent-blue); text-shadow: 0 0 10px var(--accent-blue); }
+.glow-icon.purple { color: var(--accent-purple); text-shadow: 0 0 10px var(--accent-purple); }
+.glow-icon.cyan { color: var(--accent-cyan); text-shadow: 0 0 10px var(--accent-cyan); }
+
+
+/* Glassmorphism Visuals */
+.visual-content {
+    position: relative;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.glass-card {
+    width: 350px;
+    height: 350px;
+    background: var(--glass-bg);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid var(--glass-border);
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    box-shadow: 0 25px 45px rgba(0, 0, 0, 0.5);
+    transition: transform 0.5s ease;
+    transform-style: preserve-3d;
+}
+
+.glass-card:hover {
+    transform: scale(1.05) translateY(-10px);
+}
+
+.giant-icon {
+    font-size: 8rem;
+    z-index: 2;
+    background: rgba(255, 255, 255, 0.1);
+    -webkit-background-clip: text;
+    background-clip: text;
+}
+.giant-icon.blue { color: var(--accent-blue); text-shadow: 0 0 30px rgba(255, 126, 95, 0.8); }
+.giant-icon.purple { color: var(--accent-purple); text-shadow: 0 0 30px rgba(255, 179, 71, 0.8); }
+.giant-icon.cyan { color: var(--accent-cyan); text-shadow: 0 0 30px rgba(255, 65, 108, 0.8); }
+
+.glow-orb {
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    filter: blur(60px);
+    z-index: 1;
+    opacity: 0.6;
+}
+.glow-orb.blue { background: var(--accent-blue); }
+.glow-orb.purple { background: var(--accent-purple); }
+.glow-orb.cyan { background: var(--accent-cyan); }
+
+/* Team Section */
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.team-card {
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    padding: 2rem;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.team-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--primary-color);
+    box-shadow: 0 0 20px rgba(255, 81, 47, 0.3);
+}
+
+.team-img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin-bottom: 1rem;
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2.5rem;
+    margin: 0 auto 1.5rem;
+    box-shadow: 0 0 15px var(--primary-color);
+}
+
+.team-card h3 {
+    font-family: 'Orbitron', sans-serif;
+    margin-bottom: 0.5rem;
+    color: #fff;
+}
+
+.team-card p {
+    color: #b0bbd0;
+    font-size: 0.9rem;
+}
+
+/* Contact Section */
+.contact-container {
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    padding: 3rem;
+    border-radius: 20px;
+    box-shadow: 0 25px 45px rgba(0, 0, 0, 0.5);
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.contact-form input,
+.contact-form textarea {
+    background: rgba(0, 0, 0, 0.3);
+    border: 1px solid var(--glass-border);
+    padding: 1rem;
+    border-radius: 10px;
+    color: #fff;
+    font-family: 'Inter', sans-serif;
+    font-size: 1rem;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 10px rgba(255, 81, 47, 0.4);
+}
+
+.contact-form textarea {
+    resize: none;
+    height: 150px;
+}
+
+.contact-form button {
+    cursor: none; /* Keep custom cursor working */
+}
+
+/* -------------------------------------------
+   NEW FEATURES (Case Studies, Careers, News, FAQ, Newsletter, Trusted Slider)
+------------------------------------------- */
+
+/* Reusables */
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    margin-top: 3rem;
+}
+.grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 3rem;
+    margin-top: 3rem;
+}
+.gap-4 { gap: 4rem; }
+.text-left { text-align: left; }
+
+/* Trusted By Slider */
+.trusted-section {
+    padding: 3rem 0;
+    overflow: hidden;
+    background: rgba(0,0,0,0.4);
+    border-top: 1px solid var(--glass-border);
+    border-bottom: 1px solid var(--glass-border);
+    text-align: center;
+}
+.trusted-title {
+    color: #a0aabf;
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: 2rem;
+}
+.slider {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+}
+.slider::before, .slider::after {
+    content: "";
+    position: absolute;
+    width: 150px;
+    height: 100%;
+    z-index: 2;
+    top: 0;
+}
+.slider::before {
+    left: 0;
+    background: linear-gradient(to right, var(--bg-color) 0%, rgba(11,3,3,0) 100%);
+}
+.slider::after {
+    right: 0;
+    background: linear-gradient(to left, var(--bg-color) 0%, rgba(11,3,3,0) 100%);
+}
+.slide-track {
+    display: flex;
+    width: calc(200px * 14); /* Number of total slides (7 original + 7 duplicated) * width of each slide */
+    animation: scroll 40s linear infinite;
+}
+.slide {
+    width: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 3rem;
+    color: rgba(255, 255, 255, 0.2);
+    transition: color 0.3s ease;
+}
+.slide:hover {
+    color: var(--primary-color);
+}
+@keyframes scroll {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(calc(-200px * 7)); }
+}
+
+/* Case Studies & Testimonials */
+.cases-card, .testimonial-card {
+    padding: 2.5rem 2rem;
+    width: 100%;
+    height: auto;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+.cases-card h3 {
+    font-family: 'Orbitron', sans-serif;
+    color: #fff;
+    margin: 1rem 0;
+    font-size: 1.3rem;
+}
+.cases-card p {
+    color: #a0aabf;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+.testimonial-card .quote {
+    font-size: 1.1rem;
+    font-style: italic;
+    color: #e0e5f5;
+    margin-bottom: 2rem;
+    position: relative;
+}
+.testimonial-card .quote::before {
+    content: '"';
+    font-family: 'Orbitron', sans-serif;
+    font-size: 4rem;
+    position: absolute;
+    top: -20px;
+    left: -15px;
+    color: var(--primary-color);
+    opacity: 0.2;
+}
+.testimonial-card .author {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-top: auto;
+}
+.testimonial-card .avatar {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: var(--glass-border);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2rem;
+    color: var(--primary-color);
+}
+.testimonial-card .author h4 {
+    color: #fff;
+    font-size: 1rem;
+    margin-bottom: 0.2rem;
+}
+.testimonial-card .author span {
+    color: var(--primary-color);
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Careers List */
+.careers-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+.career-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(0,0,0,0.3);
+    border: 1px solid var(--glass-border);
+    padding: 1.5rem;
+    border-radius: 10px;
+    transition: transform 0.3s, border-color 0.3s, box-shadow 0.3s;
+}
+.career-item:hover {
+    transform: translateX(10px);
+    border-color: var(--primary-color);
+    box-shadow: 0 0 15px rgba(255, 81, 47, 0.2);
+}
+.career-item h4 {
+    color: #fff;
+    font-size: 1.1rem;
+    margin-bottom: 0.3rem;
+}
+.career-item span {
+    color: #a0aabf;
+    font-size: 0.9rem;
+}
+.apply-btn {
+    padding: 0.5rem 1.5rem;
+    background: transparent;
+    border: 1px solid var(--primary-color);
+    color: var(--primary-color);
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s;
+}
+.apply-btn:hover {
+    background: var(--primary-color);
+    color: #fff;
+    box-shadow: 0 0 10px var(--primary-color);
+}
+
+/* News List */
+.news-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+.news-item {
+    text-decoration: none;
+    display: block;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid var(--glass-border);
+    transition: transform 0.3s;
+}
+.news-item:hover {
+    transform: translateX(10px);
+}
+.news-item .date {
+    color: var(--primary-color);
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    display: block;
+    margin-bottom: 0.5rem;
+}
+.news-item h4 {
+    color: #fff;
+    font-size: 1.1rem;
+    transition: color 0.3s;
+}
+.news-item:hover h4 {
+    color: var(--primary-color);
+}
+
+/* FAQ */
+.faq-section {
+    margin-top: 2rem;
+}
+.faq-item {
+    margin-bottom: 1rem;
+    border: 1px solid var(--glass-border);
+    border-radius: 10px;
+    background: rgba(0,0,0,0.3);
+    overflow: hidden;
+}
+.faq-question {
+    width: 100%;
+    text-align: left;
+    padding: 1.5rem;
+    background: transparent;
+    border: none;
+    color: #fff;
+    font-family: 'Inter', sans-serif;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: none; /* using custom cursor */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: color 0.3s;
+}
+.faq-question:hover {
+    color: var(--primary-color);
+}
+.faq-question i {
+    transition: transform 0.3s;
+}
+.faq-question.active i {
+    transform: rotate(45deg);
+    color: var(--primary-color);
+}
+.faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    padding: 0 1.5rem;
+    transition: max-height 0.3s ease, padding 0.3s ease;
+}
+.faq-question.active + .faq-answer {
+    max-height: 200px;
+    padding: 0 1.5rem 1.5rem 1.5rem;
+}
+.faq-answer p {
+    color: #a0aabf;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+/* Newsletter Section */
+.newsletter-section {
+    padding: 100px 5%;
+    background: linear-gradient(135deg, rgba(255, 81, 47, 0.05) 0%, rgba(240, 152, 25, 0.05) 100%);
+    border-top: 1px solid var(--glass-border);
+}
+.newsletter-form {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    max-width: 600px;
+    margin: 2rem auto 0;
+}
+.newsletter-form input {
+    flex: 1;
+    background: rgba(0, 0, 0, 0.5);
+    border: 1px solid var(--glass-border);
+    padding: 1rem 1.5rem;
+    border-radius: 30px;
+    color: #fff;
+    font-family: 'Inter', sans-serif;
+    font-size: 1rem;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+.newsletter-form input:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 15px rgba(255, 81, 47, 0.3);
+}
+
+/* Responsive Overrides */
+@media (max-width: 900px) {
+    .grid-3, .grid-2 {
+        grid-template-columns: 1fr;
+    }
+    .careers-list {
+        text-align: left;
+    }
+    .career-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+    .newsletter-form {
+        flex-direction: column;
+    }
+}
+
+/* Footer */
+footer {
+    padding: 3rem 5%;
+    border-top: 1px solid var(--glass-border);
+    background: rgba(3, 4, 11, 0.9);
+    text-align: center;
+}
+
+.footer-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.social-links {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.social-links a {
+    color: #fff;
+    font-size: 1.5rem;
+    transition: color 0.3s, text-shadow 0.3s;
+}
+
+.social-links a:hover {
+    color: var(--primary-color);
+    text-shadow: 0 0 10px var(--primary-color);
+}
+
+/* Responsiveness */
+@media (max-width: 900px) {
+    .section-content, .section-content.reverse {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    
+    .right-align .section-content {
+        direction: ltr;
+    }
+    
+    .feature-list li {
+        justify-content: center;
+    }
+    
+    .glitch {
+        font-size: 3.5rem;
+    }
+    
+    .navbar {
+        flex-direction: column;
+        gap: 1rem;
+    }
+}
+
+</style>
+</head>
+<body>
+    <div id="particles-js"></div>
+    
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <nav class="navbar">
+        <div class="logo">
+            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <polygon points="50,5 95,25 95,75 50,95 5,75 5,25" fill="none" stroke="var(--primary-color)" stroke-width="5" />
+                <polygon points="50,20 80,35 80,65 50,80 20,65 20,35" fill="none" stroke="var(--secondary-color)" stroke-width="4" />
+                <circle cx="50" cy="50" r="10" fill="var(--primary-color)" />
+                <line x1="50" y1="5" x2="50" y2="20" stroke="var(--primary-color)" stroke-width="3" />
+                <line x1="50" y1="80" x2="50" y2="95" stroke="var(--primary-color)" stroke-width="3" />
+            </svg>
+            QUANTUM <span>APEX</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#computing">Computing</a></li>
+            <li><a href="#ai">AI</a></li>
+            <li><a href="#marketing">Marketing</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#team">Team</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header id="home" class="hero section">
+        <div class="hero-content">
+            <h1 class="glitch" data-text="QUANTUM APEX INDIA">QUANTUM APEX INDIA</h1>
+            <p class="subtitle gs-fade">Pioneering the Next Era of Intelligence and Performance</p>
+            <a href="#computing" class="cta-button gs-fade">Explore the Future <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="scroll-down">
+            <i class="fa-solid fa-chevron-down"></i>
+        </div>
+    </header>
+
+    <section id="computing" class="section">
+        <div class="container">
+            <div class="section-content">
+                <div class="text-content gs-reveal-left">
+                    <h2>India's <span class="highlight">Computing Chip</span> Revolution</h2>
+                    <p>At Quantum Apex India, we are orchestrating the manufacturing and design of indigenous, high-performance computing chips. Our silicium architecture transcends conventional limits, delivering unprecedented parallel processing for enterprise and edge environments.</p>
+                    <ul class="feature-list">
+                        <li><i class="fa-solid fa-microchip glow-icon blue"></i> 3nm Quantum Architecture</li>
+                        <li><i class="fa-solid fa-bolt glow-icon blue"></i> Low Latency & High Power Efficiency</li>
+                        <li><i class="fa-solid fa-shield-halved glow-icon blue"></i> Hardware-level Neural Security</li>
+                    </ul>
+                </div>
+                <div class="visual-content gs-reveal-right">
+                    <div class="glass-card 3d-card">
+                        <div class="glow-orb blue"></div>
+                        <i class="fa-solid fa-memory giant-icon blue"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="ai" class="section right-align">
+        <div class="container">
+            <div class="section-content reverse">
+                <div class="text-content gs-reveal-right">
+                    <h2>Unmatched <span class="highlight purple">AI Performance</span></h2>
+                    <p>Leveraging our proprietary hardware, Quantum Apex India is pushing the boundaries of Artificial Intelligence. From foundational models to real-time generative inference, our AI stack empowers India's tech ecosystem to operate at a global scale.</p>
+                    <ul class="feature-list">
+                        <li><i class="fa-solid fa-brain glow-icon purple"></i> Cognitive Processing Units (CPUs)</li>
+                        <li><i class="fa-solid fa-network-wired glow-icon purple"></i> Trillion-Parameter Model Support</li>
+                        <li><i class="fa-solid fa-robot glow-icon purple"></i> Edge AI Deployment</li>
+                    </ul>
+                </div>
+                <div class="visual-content gs-reveal-left">
+                    <div class="glass-card 3d-card">
+                        <div class="glow-orb purple"></div>
+                        <i class="fa-solid fa-brain giant-icon purple"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="marketing" class="section">
+        <div class="container">
+            <div class="section-content">
+                <div class="text-content gs-reveal-left">
+                    <h2>Growth in <span class="highlight cyan">Digital Marketing</span></h2>
+                    <p>India is experiencing an explosive digital transformation. Quantum Apex utilizes its AI models and vast computing power to deliver hyper-personalized digital marketing solutions, driving exponential growth and unseen ROI for businesses nationwide.</p>
+                    <ul class="feature-list">
+                        <li><i class="fa-solid fa-chart-line glow-icon cyan"></i> AI-Driven Campaign Optimization</li>
+                        <li><i class="fa-solid fa-users-viewfinder glow-icon cyan"></i> Hyper-Personalized Targeting</li>
+                        <li><i class="fa-solid fa-magnifying-glass-chart glow-icon cyan"></i> Predictive Analytics & Insights</li>
+                    </ul>
+                </div>
+                <div class="visual-content gs-reveal-right">
+                    <div class="glass-card 3d-card">
+                        <div class="glow-orb cyan"></div>
+                        <i class="fa-solid fa-chart-pie giant-icon cyan"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- New Team Section -->
+    <section id="team" class="section">
+        <div class="container" style="text-align: center;">
+            <h2 class="gs-zoom">Meet the <span class="highlight purple">Innovators</span></h2>
+            <p class="subtitle gs-fade" style="margin-bottom: 0;">The brilliant minds powering India's tech future.</p>
+            
+            <div class="team-grid">
+                <div class="team-card gs-stagger">
+                    <div class="team-img"><i class="fa-solid fa-user-astronaut" style="color: #fff;"></i></div>
+                    <h3>Rohan S.</h3>
+                    <p>Chief Quantum Architect</p>
+                </div>
+                <div class="team-card gs-stagger">
+                    <div class="team-img"><i class="fa-solid fa-user-secret" style="color: #fff;"></i></div>
+                    <h3>Priya K.</h3>
+                    <p>Head of Generative AI</p>
+                </div>
+                <div class="team-card gs-stagger">
+                    <div class="team-img"><i class="fa-solid fa-user-tie" style="color: #fff;"></i></div>
+                    <h3>Aarav M.</h3>
+                    <p>VP of Digital Growth</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- New Contact Section -->
+    <section id="contact" class="section right-align">
+        <div class="container" style="text-align: center;">
+            <h2 class="gs-zoom">Secure a <span class="highlight cyan">Connection</span></h2>
+            <p class="subtitle gs-fade">Reach out to explore synergies and partnerships.</p>
+            
+            <div class="contact-container gs-reveal-up">
+                <form class="contact-form">
+                    <input type="text" placeholder="Access ID (Your Name)" required>
+                    <input type="email" placeholder="Comms Channel (Your Email)" required>
+                    <textarea placeholder="Transmit Message" required></textarea>
+                    <button type="submit" class="cta-button">Initialize Transmission <i class="fa-solid fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trusted By Slider -->
+    <div class="trusted-section">
+        <h3 class="trusted-title gs-fade">Trusted By Global Ecosystem Partners</h3>
+        <div class="slider">
+            <div class="slide-track">
+                <div class="slide"><i class="fa-brands fa-aws"></i></div>
+                <div class="slide"><i class="fa-brands fa-google"></i></div>
+                <div class="slide"><i class="fa-brands fa-microsoft"></i></div>
+                <div class="slide"><i class="fa-brands fa-meta"></i></div>
+                <div class="slide"><i class="fa-brands fa-nvidia"></i></div>
+                <div class="slide"><i class="fa-brands fa-apple"></i></div>
+                <div class="slide"><i class="fa-brands fa-amazon"></i></div>
+                <!-- Duplicate for infinite smooth scroll -->
+                <div class="slide"><i class="fa-brands fa-aws"></i></div>
+                <div class="slide"><i class="fa-brands fa-google"></i></div>
+                <div class="slide"><i class="fa-brands fa-microsoft"></i></div>
+                <div class="slide"><i class="fa-brands fa-meta"></i></div>
+                <div class="slide"><i class="fa-brands fa-nvidia"></i></div>
+                <div class="slide"><i class="fa-brands fa-apple"></i></div>
+                <div class="slide"><i class="fa-brands fa-amazon"></i></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Case Studies Section -->
+    <section id="cases" class="section" style="padding-top: 50px;">
+        <div class="container" style="text-align: center;">
+            <h2 class="gs-zoom">Real World <span class="highlight purple">Impact</span></h2>
+            <p class="subtitle gs-fade">How Quantum Apex India is shifting the silicon paradigm.</p>
+            <div class="grid-3 gs-reveal-up">
+                <div class="glass-card cases-card">
+                    <i class="fa-solid fa-server glow-icon"></i>
+                    <h3>Hyper-Scale Cloud</h3>
+                    <p>Reduced datacenter latency by 45% using our proprietary 3nm cognitive processing units for a top-tier Indian ISP.</p>
+                </div>
+                <div class="glass-card cases-card">
+                    <i class="fa-solid fa-robot glow-icon"></i>
+                    <h3>Edge Generative AI</h3>
+                    <p>Enabled real-time LLM inference on edge devices for an agriculture giant, revolutionizing remote crop diagnostics.</p>
+                </div>
+                <div class="glass-card cases-card">
+                    <i class="fa-solid fa-money-bill-trend-up glow-icon"></i>
+                    <h3>FinTech Acceleration</h3>
+                    <p>Deployed hardware-level quantum encryption, securing over 10M daily transactions with zero latency overhead.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials / Social Proof -->
+    <section id="testimonials" class="section right-align">
+        <div class="container" style="text-align: center;">
+            <h2 class="gs-zoom">Tech Leader <span class="highlight cyan">Testimonials</span></h2>
+            <p class="subtitle gs-fade">The industry response to the Silicium architecture.</p>
+            <div class="grid-2 gs-reveal-up">
+                <div class="glass-card testimonial-card text-left">
+                    <p class="quote">"Quantum Apex radically changed our infrastructure costs. Their edge inference chips are generations ahead in power-efficiency."</p>
+                    <div class="author">
+                        <div class="avatar"><i class="fa-solid fa-user"></i></div>
+                        <div>
+                            <h4>Siddharth V.</h4>
+                            <span>CTO, Nexus Corp.</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="glass-card testimonial-card text-left">
+                    <p class="quote">"The hardware-level neural security offered by Quantum Apex represents the gold standard for deploying AI in sensitive domestic environments."</p>
+                    <div class="author">
+                        <div class="avatar"><i class="fa-solid fa-user"></i></div>
+                        <div>
+                            <h4>Kavita R.</h4>
+                            <span>Director of Engineering, AlphaSys</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Career Openings -->
+    <section class="section">
+        <div class="container section-content reverse">
+            <div class="text-content gs-reveal-right">
+                <h2>Join The <span class="highlight blue">Silicon Revolution</span></h2>
+                <p>We are actively searching for brilliant minds to join Rohan, Priya, Aarav, and the rest of the Quantum Apex visionaries. If you are passionate about building the foundational hardware and AI structures for India's future, apply below.</p>
+                <div class="careers-list">
+                    <div class="career-item">
+                        <div>
+                            <h4>Senior VLSI Design Engineer</h4>
+                            <span>Bengaluru, On-Site</span>
+                        </div>
+                        <a href="#apply" class="apply-btn">Apply</a>
+                    </div>
+                    <div class="career-item">
+                        <div>
+                            <h4>LLM Optimization Specialist</h4>
+                            <span>Hyderabad, Hybrid</span>
+                        </div>
+                        <a href="#apply" class="apply-btn">Apply</a>
+                    </div>
+                    <div class="career-item">
+                        <div>
+                            <h4>VP of Growth Marketing</h4>
+                            <span>Mumbai, On-Site</span>
+                        </div>
+                        <a href="#apply" class="apply-btn">Apply</a>
+                    </div>
+                </div>
+            </div>
+            <div class="visual-content gs-reveal-left">
+                <div class="glass-card 3d-card">
+                    <div class="glow-orb blue"></div>
+                    <i class="fa-solid fa-rocket giant-icon blue"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- News/Press & FAQ -->
+    <section id="features" class="section">
+        <div class="container">
+            <div class="grid-2 gap-4">
+                <div class="gs-reveal-right text-left">
+                    <h3>Recent News & Press</h3>
+                    <div class="news-list">
+                        <a href="#" class="news-item">
+                            <span class="date">Oct 12, 2026</span>
+                            <h4>Quantum Apex secures Series B to scale 3nm output.</h4>
+                        </a>
+                        <a href="#" class="news-item">
+                            <span class="date">Sep 04, 2026</span>
+                            <h4>Partnership announced with India's defense sector for quantum encryption.</h4>
+                        </a>
+                        <a href="#" class="news-item">
+                            <span class="date">Jul 18, 2026</span>
+                            <h4>Priya K. named "Top 50 Women in AI" by Tech Chronicle.</h4>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="gs-reveal-left text-left faq-section">
+                    <h3>Frequently Asked Questions</h3>
+                    <div class="faq-item">
+                        <button class="faq-question">What is Hardware-level Neural Security? <i class="fa-solid fa-plus"></i></button>
+                        <div class="faq-answer">
+                            <p>Our chips physically isolate security enclaves from memory paths used for general processing, ensuring LLM weights and data cannot be intercepted via software exploits.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">How does your Edge AI stack work? <i class="fa-solid fa-plus"></i></button>
+                        <div class="faq-answer">
+                            <p>We provide ultra-low-power accelerators (cognitive processing units) combined with a unified software stack, allowing you to deploy trillion-parameter models directly on endpoints like autonomous drones or industrial robotics.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <div class="newsletter-section">
+        <div class="container" style="text-align: center;">
+            <h3 class="gs-zoom">Stay Updated on the Silicon Revolution</h3>
+            <p class="subtitle gs-fade">Get the latest breakthroughs in Indian semiconductor tech delivered to your inbox.</p>
+            <form class="newsletter-form gs-reveal-up">
+                <input type="email" placeholder="Enter your email address" required>
+                <button type="submit" class="cta-button">Subscribe</button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content gs-zoom">
+            <div class="logo">
+                <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" style="width: 25px; height: 25px;">
+                    <polygon points="50,5 95,25 95,75 50,95 5,75 5,25" fill="none" stroke="var(--primary-color)" stroke-width="5" />
+                    <circle cx="50" cy="50" r="10" fill="var(--primary-color)" />
+                </svg>
+                QUANTUM <span>APEX</span>
+            </div>
+            <p>&copy; 2026 Quantum Apex India. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-github"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <!-- Particles.js -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <!-- GSAP for Animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <!-- ScrollTrigger for Scroll Animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <!-- Custom JS -->
+    <script>
+// Wait for the DOM to load
+document.addEventListener("DOMContentLoaded", () => {
+    
+    // Custom Cursor tracking
+    const cursor = document.querySelector('.cursor');
+    const follower = document.querySelector('.cursor-follower');
+    
+    // Only apply custom cursor on desktop
+    if(window.matchMedia("(pointer: fine)").matches) {
+        document.addEventListener('mousemove', (e) => {
+            gsap.to(cursor, {x: e.clientX, y: e.clientY, duration: 0, ease: "power2.out"});
+            gsap.to(follower, {x: e.clientX, y: e.clientY, duration: 0.15, ease: "power2.out"});
+        });
+
+        // Add hover effects for links & buttons
+        const interactables = document.querySelectorAll('a, button, .glass-card, .team-card');
+        interactables.forEach(el => {
+            el.addEventListener('mouseenter', () => {
+                gsap.to(cursor, {scale: 1.5, duration: 0.2});
+                gsap.to(follower, {scale: 1.5, borderColor: "rgba(255,255,255,0.8)", duration: 0.2});
+            });
+            el.addEventListener('mouseleave', () => {
+                gsap.to(cursor, {scale: 1, duration: 0.2});
+                gsap.to(follower, {scale: 1, borderColor: "rgba(255, 81, 47, 0.5)", duration: 0.2});
+            });
+        });
+    } else {
+        cursor.style.display = 'none';
+        follower.style.display = 'none';
+    }
+
+    // Initialize Particles.js (a starry constellation cinematic effect)
+    if(window.particlesJS) {
+        particlesJS('particles-js', {
+            "particles": {
+                "number": {
+                    "value": 100,
+                    "density": { "enable": true, "value_area": 800 }
+                },
+                "color": { "value": ["#ff512f", "#f09819", "#ffffff"] },
+                "shape": { "type": "circle" },
+                "opacity": {
+                    "value": 0.5,
+                    "random": true,
+                    "anim": { "enable": true, "speed": 1, "opacity_min": 0.1, "sync": false }
+                },
+                "size": {
+                    "value": 3,
+                    "random": true,
+                    "anim": { "enable": false, "speed": 40, "size_min": 0.1, "sync": false }
+                },
+                "line_linked": {
+                    "enable": true,
+                    "distance": 150,
+                    "color": "#ffffff",
+                    "opacity": 0.1,
+                    "width": 1
+                },
+                "move": {
+                    "enable": true,
+                    "speed": 2,
+                    "direction": "none",
+                    "random": false,
+                    "straight": false,
+                    "out_mode": "out",
+                    "bounce": false,
+                    "attract": { "enable": false, "rotateX": 600, "rotateY": 1200 }
+                }
+            },
+            "interactivity": {
+                "detect_on": "canvas",
+                "events": {
+                    "onhover": { "enable": true, "mode": "grab" },
+                    "onclick": { "enable": true, "mode": "push" },
+                    "resize": true
+                },
+                "modes": {
+                    "grab": { "distance": 200, "line_linked": { "opacity": 0.5 } },
+                    "push": { "particles_nb": 4 }
+                }
+            },
+            "retina_detect": true
+        });
+    }
+
+    // GSAP Scroll Animations
+    gsap.registerPlugin(ScrollTrigger);
+
+    // Hero Section fades
+    gsap.from(".logo", { y: -50, opacity: 0, duration: 1, ease: "power3.out" });
+    gsap.from(".nav-links li", { y: -50, opacity: 0, duration: 1, stagger: 0.1, ease: "power3.out" });
+    
+    // Animate hero elements
+    gsap.from(".glitch", { opacity: 0, y: 50, duration: 1.5, delay: 0.5, ease: "power4.out" });
+    gsap.from(".gs-fade", { opacity: 0, y: 30, duration: 1, stagger: 0.3, delay: 1, ease: "power2.out" });
+
+    // Section reveal animations
+    const revealLeftElements = document.querySelectorAll('.gs-reveal-left');
+    revealLeftElements.forEach((el) => {
+        gsap.from(el, {
+            scrollTrigger: {
+                trigger: el,
+                start: "top 85%",
+                toggleActions: "play none none reverse"
+            },
+            x: -100,
+            opacity: 0,
+            duration: 1.2,
+            ease: "power3.out"
+        });
+    });
+
+    const revealRightElements = document.querySelectorAll('.gs-reveal-right');
+    revealRightElements.forEach((el) => {
+        gsap.from(el, {
+            scrollTrigger: {
+                trigger: el,
+                start: "top 85%",
+                toggleActions: "play none none reverse"
+            },
+            x: 100,
+            opacity: 0,
+            duration: 1.2,
+            ease: "power3.out"
+        });
+    });
+    
+    // New Animations for Team and Contact
+    const zoomElements = document.querySelectorAll('.gs-zoom');
+    zoomElements.forEach((el) => {
+        gsap.from(el, {
+            scrollTrigger: {
+                trigger: el,
+                start: "top 90%",
+                toggleActions: "play none none reverse"
+            },
+            scale: 0.8,
+            opacity: 0,
+            duration: 1,
+            ease: "back.out(1.7)"
+        });
+    });
+
+    const revealUpElements = document.querySelectorAll('.gs-reveal-up');
+    revealUpElements.forEach((el) => {
+        gsap.from(el, {
+            scrollTrigger: {
+                trigger: el,
+                start: "top 85%",
+                toggleActions: "play none none reverse"
+            },
+            y: 100,
+            opacity: 0,
+            duration: 1,
+            ease: "power3.out"
+        });
+    });
+
+    // Staggered list reveals
+    gsap.utils.toArray('.team-grid').forEach((grid) => {
+        gsap.from(grid.querySelectorAll('.gs-stagger'), {
+            scrollTrigger: {
+                trigger: grid,
+                start: "top 85%",
+                toggleActions: "play none none reverse"
+            },
+            y: 50,
+            opacity: 0,
+            duration: 0.8,
+            stagger: 0.2,
+            ease: "power2.out"
+        });
+    });
+    
+    // Add hover effects for links & buttons
+    const interactables = document.querySelectorAll('a, button, .glass-card, .team-card, .career-item, .faq-question');
+    if(window.matchMedia("(pointer: fine)").matches) {
+        interactables.forEach(el => {
+            el.addEventListener('mouseenter', () => {
+                gsap.to(cursor, {scale: 1.5, duration: 0.2});
+                gsap.to(follower, {scale: 1.5, borderColor: "rgba(255,255,255,0.8)", duration: 0.2});
+            });
+            el.addEventListener('mouseleave', () => {
+                gsap.to(cursor, {scale: 1, duration: 0.2});
+                gsap.to(follower, {scale: 1, borderColor: "rgba(255, 81, 47, 0.5)", duration: 0.2});
+            });
+        });
+    }
+
+    // Add 3D tilt effect to glass cards manually for an extra cinematic feel
+    const cards = document.querySelectorAll('.3d-card, .cases-card, .testimonial-card');
+    cards.forEach(card => {
+        card.addEventListener('mousemove', e => {
+            const rect = card.getBoundingClientRect();
+            const x = e.clientX - rect.left; // x position within the element.
+            const y = e.clientY - rect.top;  // y position within the element.
+            
+            const centerX = rect.width / 2;
+            const centerY = rect.height / 2;
+            
+            const rotateX = ((y - centerY) / centerY) * -5; // Reduced max rotation for smaller cards
+            const rotateY = ((x - centerX) / centerX) * 5;
+            
+            card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale3d(1.02, 1.02, 1.02)`;
+        });
+        
+        card.addEventListener('mouseleave', () => {
+            card.style.transform = `perspective(1000px) rotateX(0deg) rotateY(0deg) scale3d(1, 1, 1)`;
+        });
+    });
+
+    // FAQ Accordion Logic
+    const faqButtons = document.querySelectorAll('.faq-question');
+    faqButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+            btn.classList.toggle('active');
+            // Other logic handled via CSS max-height transition based on + sibling selector!
+        });
+    });
+
+});
+
+</script>
+</body>
+</html>
